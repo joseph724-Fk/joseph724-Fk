@@ -10,7 +10,7 @@
 
 <p align="center">
   <img 
-    src="https://josephnwauda.com/media/2025/02/cropped-jojo-logo-512.png" 
+    src="[https://josephnwauda.com/media/2025/02/cropped-jojo-logo-512.png](https://avatars.githubusercontent.com/u/81398503?s=400&v=4)" 
     alt="Joseph Nwauda" 
     width="170" 
   />
